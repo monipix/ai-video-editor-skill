@@ -1,0 +1,12 @@
+{
+  "name": "monipix-video-editor",
+  "version": "1.0.0",
+  "description": "Trim, rotate, speed-adjust, and mute MP4, MOV, WebM, and MKV videos in chat with Monipix Video Editor.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://video-editor.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
